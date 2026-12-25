@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formrix gizlilik politikası</title>
+<meta name="description" content="Formrix verilerini nasıl işler: çizimler cihazında kalır; isteğe bağlı Google girişiyle kendi Google Drive'ına yedeklenir.">
+<link rel="icon" type="image/png" href="logo-120.png">
+<style>
+  :root {
+    --page: #F4F5F7; --surface: #FFFFFF; --border: rgba(0,0,0,.09);
+    --text: #1A1A1A; --text2: #666666; --accent: #1F6FE5; --accent-fill: rgba(31,111,229,.12); --on-accent: #0B4CAD;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #121315; --surface: #1C1D20; --border: rgba(255,255,255,.10);
+      --text: #E6E6E8; --text2: #9B9CA1; --accent: #5E9BF7; --accent-fill: rgba(94,155,247,.16); --on-accent: #9CC2FF;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--text);
+    font: 400 16px/1.6 Roboto, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 24px 16px 48px; }
+  header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  header img { width: 40px; height: 40px; }
+  header a.home { display: flex; align-items: center; gap: 12px; color: var(--text); text-decoration: none; font-weight: 500; font-size: 20px; }
+  header nav { margin-left: auto; display: flex; gap: 8px; }
+  header nav a { padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border); color: var(--text); text-decoration: none; font-size: 14px; }
+  header nav a.active { background: var(--accent-fill); color: var(--on-accent); border-color: transparent; font-weight: 500; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
+  h1 { font-size: 26px; font-weight: 500; margin: 0 0 8px; }
+  h2 { font-size: 19px; font-weight: 500; margin: 28px 0 8px; }
+  h3 { font-size: 16px; font-weight: 500; margin: 18px 0 4px; }
+  p, li { margin: 6px 0; }
+  ul { padding-left: 22px; }
+  .meta { color: var(--text2); font-size: 14px; margin: 0 0 16px; }
+  .summary { background: var(--accent-fill); border-radius: 12px; padding: 4px 20px; margin: 16px 0; }
+  a { color: var(--accent); }
+  code { font-family: ui-monospace, Consolas, monospace; font-size: 14px; }
+  footer { color: var(--text2); font-size: 14px; margin-top: 24px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" href="./"><img src="logo-120.png" alt="">Formrix</a>
+    <nav><a href="privacy.html" hreflang="en">English</a><a class="active" href="gizlilik.html">Türkçe</a></nav>
+  </header>
+
+  <main class="card">
+    <h1>Formrix gizlilik politikası</h1>
+    <p class="meta">Yürürlük tarihi: 25.12.2026 · Geliştirici: Formrix ("biz") ·
+      İletişim: <a href="mailto:formrix.cad@gmail.com">formrix.cad@gmail.com</a></p>
+
+    <p>Bu politika Android için Formrix uygulamasını ve Windows için Formrix'i (PC sürümü) kapsar.</p>
+
+    <div class="summary">
+      <h2>Kısaca</h2>
+      <ul>
+        <li>Formrix hesap açmadan ve internet olmadan tam olarak çalışır. Çizimlerin cihazında kalır.</li>
+        <li>Google ile oturum açmak isteğe bağlıdır. Açarsan çizimlerin <strong>kendi Google Drive'ındaki</strong>
+          bir "Formrix" klasörüne yedeklenir ve cihazların arasında eşitlenir.</li>
+        <li>Verilerin cihazınla Google arasında doğrudan gider. <strong>Formrix'in sunucusu yoktur:</strong>
+          verilerini almayız, saklamayız, satmayız. Reklam, analiz ya da takip aracı kullanmayız.</li>
+      </ul>
+    </div>
+
+    <h2>1. Cihazında tutulan veriler</h2>
+    <ul>
+      <li><strong>Çizimler</strong> (<code>.formrix</code> dosyaları), küçük resimleri, otomatik kurtarma kopyası ve
+        uygulama ayarları cihazında saklanır. PC'de çizimler Belgeler klasöründeki <code>Formrix</code>
+        klasöründedir; ayarlar, eşitleme listesi ve günlük <code>%LOCALAPPDATA%\Formrix</code> içindedir.</li>
+      <li><strong>Uygulama günlüğü:</strong> Hataları anlamak için cihazda olay, boyut ve durum kayıtları tutulur.
+        Dosya adları, çizim içeriği, e-posta adresleri ve oturum anahtarları (token) bu günlüğe yazılmaz.</li>
+      <li><strong>Hata raporu (Android):</strong> Sadece sen bir hata raporu oluşturup paylaşım menüsünden bir
+        uygulama seçersen cihazından çıkar. Raporda günlük, çökme kayıtları, uygulama sürümü ve cihaz
+        bilgisi (model, Android sürümü, grafik işlemcisi, ekran, bellek) bulunur. Açık çizim sadece sen
+        işaretlersen eklenir.</li>
+    </ul>
+
+    <h2>2. Google ile oturum açarsan</h2>
+    <p><strong>Google'dan aldığımız bilgiler:</strong> adın, e-posta adresin, profil resmin ve Google hesap
+      kimliğin. Bunlar sadece hangi hesapla oturum açtığını göstermek ve eşitlemeyi yürütmek için kullanılır
+      ve sadece cihazında saklanır.</p>
+    <p><strong>Google Drive erişimi:</strong> İzin verirsen Formrix <code>drive.file</code> iznini kullanır. Bu
+      izinle Formrix:</p>
+    <ul>
+      <li>Drive'ında görünen bir "Formrix" klasörü oluşturur,</li>
+      <li>sadece <strong>kendi oluşturduğu ya da senin Formrix ile açtığın</strong> dosyalara erişebilir,</li>
+      <li>Drive'ındaki diğer dosyaları göremez ve değiştiremez.</li>
+    </ul>
+    <p>Formrix Google'dan yalnızca şu izinleri ister: <code>openid</code>, <code>email</code>,
+      <code>profile</code> ve <code>drive.file</code>.</p>
+    <p><strong>Drive'a yüklenenler:</strong> kaydettiğin çizim dosyaları, içlerindeki küçük resim ve eşitleme için
+      gereken küçük bilgiler: belge kimliği, dosya biçimi sürümü ve cihaz türü (telefon ya da tablet modeli,
+      ör. "SM-T720", ya da "Windows PC").</p>
+    <p><strong>Ne zaman yüklenir:</strong> Kaydettiğinde, Android uygulaması arka plana geçtiğinde, "Şimdi
+      eşitle"ye bastığında ve PC'de program açıkken düzenli aralıklarla. Yüklenenler: başarıyla kaydedilip
+      doğrulanmış çizimler ve Formrix'in çizim klasöründe ilk kez görünen çizimler (aynı denetimden sonra).
+      Bir çizimi açıp bakmak hiçbir şey yüklemez.</p>
+    <p><strong>Google'ın rolü:</strong> Drive'daki dosyaların ve Google hesabın Google'ın hizmet şartlarına ve
+      gizlilik politikasına (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>)
+      tabidir.</p>
+    <h3>Google API Hizmetleri Kullanıcı Verileri Politikası</h3>
+    <p>Formrix'in Google API'lerinden aldığı bilgileri kullanması ve aktarması, Sınırlı Kullanım (Limited Use)
+      koşulları dahil olmak üzere
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı
+      Verileri Politikası</a>'na uygundur. Google kullanıcı verilerini reklam için kullanmayız, üçüncü kişilere
+      aktarmayız ya da satmayız ve genel amaçlı yapay zekâ/makine öğrenimi modellerini geliştirmek,
+      iyileştirmek ya da eğitmek için kullanmayız.</p>
+
+    <h2>3. PC'de oturum açma</h2>
+    <ul>
+      <li>Windows için Formrix, Google'ın oturum açma sayfasını web tarayıcında açar. Google sonucu doğrudan
+        senin bilgisayarındaki Formrix'e gönderir; başka bir sunucudan geçmez.</li>
+      <li>Uzun ömürlü oturum anahtarı, Windows kullanıcı hesabının Kimlik Bilgileri Yöneticisi'nde (Credential
+        Manager) tutulur; kısa ömürlü erişim anahtarı yalnızca bellekte durur. İkisi de dosyalara ya da
+        günlüklere yazılmaz.</li>
+      <li>PC'de oturumu kapatmak, saklanan anahtarı siler ve Google'da geçersiz kılar.</li>
+    </ul>
+
+    <h2>4. Diğer uygulamalarla paylaşım</h2>
+    <p>Dışa aktarma (STEP, STL, 3MF, GLB), paylaşma ve "AR'da göster" sadece sen seçtiğinde çalışır; dosya
+      senin seçtiğin uygulamaya ya da klasöre verilir.</p>
+
+    <h2>5. Apple / iCloud</h2>
+    <p>Android uygulamasındaki "Apple / iCloud — yakında" satırı yalnızca bilgi amaçlıdır. Şu an Apple ya da
+      iCloud ile hiçbir veri alışverişi yapılmaz.</p>
+
+    <h2>6. Verilerini silme ve izni geri alma</h2>
+    <ul>
+      <li><strong>Oturumu kapat:</strong> Eşitleme durur, Google'dan alınan hesap bilgileri cihazdan silinir. Yerel
+        çizimlerin silinmez.</li>
+      <li><strong>İzni geri al:</strong> Android'de oturumu kapatırken "Formrix'in Drive iznini de geri al"
+        seçeneğini kullan; PC oturum kapatılırken anahtarını kendisi geri alır. Formrix'in erişimini her
+        zaman <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> adresinden
+        de kaldırabilirsin.</li>
+      <li><strong>Drive'daki dosyalar</strong> sen silene kadar Drive'ında kalır. Formrix klasörünü Drive'dan
+        silerek hepsini kaldırabilirsin. Android uygulamasında bir çizimi silerken "Drive'dan da sil"
+        seçeneğini işaretlersen dosya Drive'ın çöp kutusuna taşınır.</li>
+      <li><strong>Uygulamayı kaldırmak</strong> Android cihazdaki uygulama verilerini siler (başka bir konuma
+        kaydettiğin dosyalar hariç). PC'de Belgeler\Formrix klasöründeki çizimlerin sen silene kadar kalır;
+        uygulama veri klasörü <code>%LOCALAPPDATA%\Formrix</code> elle silinebilir.</li>
+    </ul>
+
+    <h2>7. Güvenlik</h2>
+    <ul>
+      <li>Google ile iletişim şifreli bağlantı (HTTPS) üzerinden yapılır.</li>
+      <li>Android'de oturum anahtarlarını Google Play hizmetleri yönetir. Formrix hiçbir platformda anahtarları
+        günlüklere ya da hata raporlarına yazmaz.</li>
+    </ul>
+
+    <h2>8. Çocuklar</h2>
+    <p>Formrix 13 yaşın altındaki çocuklara yönelik değildir ve bilerek çocuklardan veri toplamaz.</p>
+
+    <h2>9. Değişiklikler</h2>
+    <p>Bu politikayı değiştirirsek yeni sürümü bu sayfada, yeni yürürlük tarihiyle yayınlarız. Önemli
+      değişiklikleri uygulama içinde de bildiririz.</p>
+
+    <h2>10. İletişim</h2>
+    <p>Sorular ve veri talepleri için: <a href="mailto:formrix.cad@gmail.com">formrix.cad@gmail.com</a></p>
+  </main>
+
+  <footer>© 2026 Formrix · <a href="./">Ana sayfa</a> · <a href="privacy.html" hreflang="en">Privacy policy (English)</a></footer>
+</div>
+</body>
+</html>
