@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formrix — parametric 3D CAD for Android</title>
+<meta name="description" content="Formrix is an offline, file-based parametric 3D CAD app for Android tablets and phones, with a Windows version. Optional Google sign-in backs up your drawings to your own Google Drive.">
+<link rel="icon" type="image/png" href="logo-120.png">
+<style>
+  :root {
+    --page: #F4F5F7; --surface: #FFFFFF; --border: rgba(0,0,0,.09);
+    --text: #1A1A1A; --text2: #666666; --accent: #1F6FE5; --accent-fill: rgba(31,111,229,.12); --on-accent: #0B4CAD;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #121315; --surface: #1C1D20; --border: rgba(255,255,255,.10);
+      --text: #E6E6E8; --text2: #9B9CA1; --accent: #5E9BF7; --accent-fill: rgba(94,155,247,.16); --on-accent: #9CC2FF;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--text);
+    font: 400 16px/1.6 Roboto, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 24px 16px 48px; }
+  header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  header .brand { display: flex; align-items: center; gap: 12px; font-weight: 500; font-size: 20px; }
+  header img { width: 40px; height: 40px; }
+  header nav { margin-left: auto; display: flex; gap: 8px; }
+  header nav a { padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border); color: var(--text); text-decoration: none; font-size: 14px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 16px; }
+  .hero { display: flex; gap: 24px; align-items: center; }
+  .hero img { width: 120px; height: 120px; flex: none; }
+  h1 { font-size: 28px; font-weight: 500; margin: 0 0 6px; }
+  h2 { font-size: 19px; font-weight: 500; margin: 0 0 8px; }
+  p, li { margin: 6px 0; }
+  ul { padding-left: 22px; }
+  .lead { font-size: 18px; margin: 0; }
+  .muted { color: var(--text2); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .grid .card { margin-bottom: 0; }
+  .note { background: var(--accent-fill); color: var(--on-accent); border-radius: 8px; padding: 10px 14px; margin-top: 16px; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .btn { display: inline-block; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-weight: 500; font-size: 15px;
+    background: var(--accent-fill); color: var(--on-accent); }
+  .btn.plain { background: transparent; border: 1px solid var(--border); color: var(--text); font-weight: 400; }
+  a { color: var(--accent); }
+  code { font-family: ui-monospace, Consolas, monospace; font-size: 14px; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 32px 0; }
+  footer { color: var(--text2); font-size: 14px; margin-top: 24px; text-align: center; }
+  @media (max-width: 640px) { .hero { flex-direction: column; align-items: flex-start; } .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="brand"><img src="logo-120.png" alt="">Formrix</span>
+    <nav><a href="#tr" hreflang="tr">Türkçe</a></nav>
+  </header>
+
+  <section class="card hero">
+    <img src="logo-120.png" alt="Formrix logo">
+    <div>
+      <h1>Formrix</h1>
+      <p class="lead">Parametric 3D CAD for Android tablets and phones. Offline and file-based, with a
+        version for Windows PCs.</p>
+      <div class="note">Formrix is in testing and not yet publicly available.</div>
+    </div>
+  </section>
+
+  <div class="grid">
+    <section class="card">
+      <h2>What it does</h2>
+      <ul>
+        <li>Sketches with dimensions and geometric relations</li>
+        <li>Extrude, revolve, loft and sweep, as added or removed material</li>
+        <li>Fillet, chamfer, hole, shell, draft, patterns and mirror</li>
+        <li>A feature tree you can edit at any time: change a dimension and the part updates</li>
+        <li>Measurements, mass properties, colors, materials and a realistic view</li>
+        <li>Import STEP and STL; export STEP, STL, 3MF and GLB</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Your drawings stay yours</h2>
+      <ul>
+        <li>Works without an account and without internet. Drawings are files on your device.</li>
+        <li>Optional Google sign-in backs up your drawings to a "Formrix" folder in your own Google Drive
+          and keeps them in sync between your tablet, phone and PC.</li>
+        <li>Formrix uses the <code>drive.file</code> permission: it can access only the files it created or
+          that you opened with it, never the rest of your Drive.</li>
+        <li>Formrix has no servers and uses no ads, analytics or tracking.</li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="card" style="margin-top:16px">
+    <h2>Privacy and contact</h2>
+    <p>How Formrix handles your data, including what it does with your Google account and Drive:</p>
+    <div class="links">
+      <a class="btn" href="privacy.html">Privacy policy</a>
+      <a class="btn plain" href="gizlilik.html" hreflang="tr">Gizlilik politikası (Türkçe)</a>
+    </div>
+    <p style="margin-top:12px">Questions, feedback and data requests:
+      <a href="mailto:formrix.cad@gmail.com">formrix.cad@gmail.com</a></p>
+  </section>
+
+  <hr>
+
+  <div id="tr" lang="tr">
+    <section class="card">
+      <h1>Formrix</h1>
+      <p class="lead">Android tabletler ve telefonlar için parametrik 3D CAD. İnternetsiz ve dosya tabanlı;
+        Windows bilgisayarlar için de bir sürümü var.</p>
+      <div class="note">Formrix şu an test aşamasında; henüz herkese açık değil.</div>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Neler yapar</h2>
+        <ul>
+          <li>Ölçülü ve geometrik ilişkili eskizler</li>
+          <li>Malzeme ekleyen ya da çıkaran ekstrüzyon, döndürme, loft ve süpürme</li>
+          <li>Radius, pah, delik, kabuk, eğim, desenler ve ayna</li>
+          <li>Her an düzenlenebilen özellik ağacı: bir ölçüyü değiştir, parça güncellensin</li>
+          <li>Ölçme, kütle özellikleri, renkler, malzemeler ve gerçekçi görünüm</li>
+          <li>STEP ve STL içe aktarma; STEP, STL, 3MF ve GLB dışa aktarma</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>Çizimlerin sende kalır</h2>
+        <ul>
+          <li>Hesap ve internet olmadan çalışır. Çizimler cihazındaki dosyalardır.</li>
+          <li>İsteğe bağlı Google girişiyle çizimlerin kendi Google Drive'ındaki bir "Formrix" klasörüne
+            yedeklenir; tablet, telefon ve PC arasında eşitlenir.</li>
+          <li>Formrix <code>drive.file</code> iznini kullanır: yalnızca kendi oluşturduğu ya da senin onunla
+            açtığın dosyalara erişebilir, Drive'ının geri kalanına asla.</li>
+          <li>Formrix'in sunucusu yoktur; reklam, analiz ya da takip kullanmaz.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="card" style="margin-top:16px">
+      <h2>Gizlilik ve iletişim</h2>
+      <p>Formrix'in verilerini, Google hesabını ve Drive'ını nasıl kullandığı:</p>
+      <div class="links">
+        <a class="btn" href="gizlilik.html">Gizlilik politikası</a>
+        <a class="btn plain" href="privacy.html" hreflang="en">Privacy policy (English)</a>
+      </div>
+      <p style="margin-top:12px">Sorular, geri bildirim ve veri talepleri:
+        <a href="mailto:formrix.cad@gmail.com">formrix.cad@gmail.com</a></p>
+    </section>
+  </div>
+
+  <footer>© 2026 Formrix · <a href="privacy.html">Privacy policy</a> · <a href="gizlilik.html" hreflang="tr">Gizlilik politikası</a></footer>
+</div>
+</body>
+</html>
